@@ -25,10 +25,12 @@
 /* Page themes, one per app */
 .theme-resizer { --accent: #3b4cc0; --accent-soft: #eceefc; --hero: linear-gradient(135deg, #4a5ed0, #25328f); }
 .theme-counter { --accent: #a4480a; --accent-soft: #fdeedd; --hero: linear-gradient(135deg, #b8560a, #6f1a1d); }
+.theme-awaaz { --accent: #ad1457; --accent-soft: #fce4ee; --hero: linear-gradient(135deg, #ad1457, #570833); }
 
 @media (prefers-color-scheme: dark) {
   .theme-resizer { --accent: #9daaff; --accent-soft: #23264a; }
   .theme-counter { --accent: #ffb06a; --accent-soft: #3a2416; }
+  .theme-awaaz { --accent: #ff8fba; --accent-soft: #3d1628; }
 }
 
 * { box-sizing: border-box; }
